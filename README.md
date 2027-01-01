@@ -17,16 +17,16 @@ I'm good at Java.
 
 <p align="left">
   Visitor count<br>
-  <img src="https://profile-counter.glitch.me/mabubu0203/count.svg" />
+  <img src="https://komarev.com/ghpvc/?username=mabubu0203&label=Profile+views&color=ff79c6&style=flat" alt="Profile views" />
 </p>
 
 ## Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-          srcset="img/github-contribution-grid-snake.svg">
-  <source media="(prefers-color-scheme: light)"
           srcset="img/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)"
+          srcset="img/github-contribution-grid-snake.svg">
   <img alt="github contribution grid snake animation"
        height="100"
        src="img/github-contribution-grid-snake.svg" />
@@ -50,7 +50,7 @@ I'm good at Java.
   <img
     alt="mabubu0203's github trophy"
     height="160"
-    src="https://github-profile-trophy-mabubu0203.vercel.app/?username=mabubu0203&theme=dracula&rank=SECRET,SSS,SS,S,AAA,AA,A&title=MultiLanguage,LongTimeUser,Commits,Repositories,Experience,Followers&row=2&column=4&margin-w=10&margin-h=10&no-bg=true" />
+    src="https://github-profile-trophy-mabubu0203.vercel.app/?username=mabubu0203&theme=dracula&rank=SECRET,SSS,SS,S,AAA,AA,A&title=MultiLanguage,LongTimeUser,Commits,Repositories,Experience,Followers&row=2&column=4&margin-w=10&margin-h=10" />
 </p>
 
 <p align="left">
